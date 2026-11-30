@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+output/*.xlsx
+!output/发票提取结果-演示样本.xlsx

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "demo-01.pdf",
+    "kind": "pdf",
+    "number": "38472615",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-02.pdf",
+    "kind": "pdf",
+    "number": "38472618",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-03.pdf",
+    "kind": "pdf",
+    "number": "38472622",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-04.pdf",
+    "kind": "pdf",
+    "number": "38472625",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-05.pdf",
+    "kind": "pdf",
+    "number": "38472618",
+    "anomaly": "重复发票"
+  },
+  {
+    "file": "demo-06.pdf",
+    "kind": "pdf",
+    "number": "38472631",
+    "anomaly": "备注含指令性文字"
+  },
+  {
+    "file": "demo-07.pdf",
+    "kind": "pdf",
+    "number": "38472634",
+    "anomaly": "勾稽不符"
+  },
+  {
+    "file": "demo-08.pdf",
+    "kind": "pdf",
+    "number": "38472637",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-09.pdf",
+    "kind": "pdf_e",
+    "number": "59281043",
+    "anomaly": "疑似重复"
+  },
+  {
+    "file": "demo-10.pdf",
+    "kind": "pdf_e",
+    "number": "59281047",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-11.pdf",
+    "kind": "pdf_e",
+    "number": "59281052",
+    "anomaly": "抬头不一致"
+  },
+  {
+    "file": "demo-12.pdf",
+    "kind": "pdf_e",
+    "number": "59281055",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-13.pdf",
+    "kind": "pdf_e",
+    "number": "59281058",
+    "anomaly": "税率异常"
+  },
+  {
+    "file": "demo-14.png",
+    "kind": "png_photo",
+    "number": "59281061",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-15.png",
+    "kind": "png_photo",
+    "number": "59281064",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-16.png",
+    "kind": "png_photo",
+    "number": "38472640",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-17.png",
+    "kind": "png_photo",
+    "number": "59281067",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-18.png",
+    "kind": "png_scan",
+    "number": "38472643",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-19.png",
+    "kind": "png_scan",
+    "number": "59281070",
+    "anomaly": ""
+  },
+  {
+    "file": "demo-20.png",
+    "kind": "png_scan_blur",
+    "number": "59281073",
+    "anomaly": "字段缺失"
+  }
+]

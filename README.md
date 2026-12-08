@@ -74,3 +74,25 @@ Built by an AI applications engineer (9 years: Java/Python, RAG, LangGraph, Agen
 **运行**：`pip install -r requirements.txt`（图片 OCR 需系统装 tesseract + chi_sim 中文包），`python3 extract_invoices.py`，换自己的票据文件夹：`python3 extract_invoices.py <文件夹> <输出.xlsx>`。
 
 作者：AI 应用开发工程师，9 年经验（Java/Python、RAG、LangGraph、Agent 编排），承接发票/文档自动化、RAG 诊断、Python 自动化相关 freelance 项目。
+
+---
+
+## Paid verification service
+
+The script above is free and open source. The same checks are also available as a **paid, human-reviewed service**: you send redacted documents, you get back one standardized Excel workbook — overview / extracted table / anomaly list — where only the flagged rows need a human look.
+
+What a sample run looks like (8 simulated pages, all data fictional): 5 invoices, 2 purchase orders, 1 statement → 6 anomalies, 1 uncertain field. Examples: duplicate invoice number, order ¥12,300 vs invoice ¥12,480 (¥180 apart), statement total ¥33,900 vs invoice total ¥33,920 (¥20 apart), an impossible date (2026-11-31), a missing seller tax ID, a 6% tax rate on goods that should be 13%.
+
+Terms (trial pricing, not long-term): free sample of 1–2 redacted pages; first small trial ¥99, up to 20 pages of ordinary documents; 24-hour target delivery; errors within the agreed scope corrected free; invoicing available within the agreed scope. Complex tables, low-clarity scans, and multi-page linked documents are quoted separately. You redact the documents yourself — no account passwords, no original credentials.
+
+Contact: open an Issue in this repo or message via the profile. No phone or WeChat published here.
+
+## 付费核验服务
+
+上面这个脚本免费开源。同样的校验也可以走**付费人工复核服务**：你发脱敏后的单据，拿回一张标准化 Excel——总览 / 提取明细 / 异常清单，只有标红的行需要人工看。
+
+一次模拟演示（8 页模拟单据，数据全虚构）：5 张发票、2 张订单、1 张对账单 → 6 条异常、1 处不确定。例如：发票号码重复；订单 12,300 对发票 12,480，差 180；对账单合计 33,900 对发票合计 33,920，差 20；日期写着不存在的 2026-11-31；销售方税号缺失；货物发票税率 6%，应为 13%。
+
+试单口径（测试价，非长期定价）：1–2 页脱敏样本免费看效果；首次小批量试单 99 元，最多 20 页普通单据；目标 24 小时交付；约定范围内错误免费修正；可按约定范围开票。复杂表格、低清晰度扫描件、多页关联单据另行确认报价。脱敏由你自己做，不索要原始票据密码与账号。
+
+联系方式：在本仓库开 Issue，或通过主页资料留言。此处不公布电话与微信。
